@@ -35,7 +35,7 @@ function App() {
   setInput("");
   setLoading(true);
 
-  const baseUrl = (import.meta as any).env.AI_ASSISTANT_SVC || "http://localhost:3000";
+  const baseUrl = (import.meta as any).env.VITE_AI_ASSISTANT_SVC || "http://localhost:3000";
   const res = await fetch(`${baseUrl}/api/v2/rag/query`, {
     method: "POST",
     headers: {
